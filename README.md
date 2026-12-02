@@ -7,52 +7,47 @@
       learning   -> only what I'm studying/learning right now.
       hobbies    -> only what I currently do (I'll add tennis and violin when I start / pick them back up...).
       favorites  -> add new keys by category (e.g., "manga": [...],)
-  - contact.txt: if I add a new link, keep the ":" aligned.
+  - (optional) contact.txt: if I add a new link, keep the ":" aligned.
 -->
 
 ```bash
-┌────────────────────────────────────────────────────────────────────────────────┐
-│                                                                                │
-│  atomudev@github:~$ whoami                                                     │
-│                                                                                │
-│  Abel Tomás Romero                                                             │
-│                                                                                │
-│  atomudev@github:~$ cat bio.txt                                                │
-│                                                                                │
-│  Backend developer from Salta, Argentina, building complete backend systems    │
-│  with Java and Spring Boot, and APIs with Python and FastAPI.                  │
-│                                                                                │
-│  atomudev@github:~$ cat stack.json                                             │
-│                                                                                │
-│  {                                                                             │
-│    "lang": ["Java", "Python", "TypeScript", "JavaScript", "R"],                │
-│    "backend": ["Spring Boot", "FastAPI", "SQLAlchemy", "Pytest"],              │
-│    "db": ["PostgreSQL", "MySQL", "SQLite", "MongoDB"],                         │
-│    "frontend": ["HTML", "CSS", "Vite"],                                        │
-│    "data": ["NumPy", "Pandas", "Matplotlib", "Jupyter Notebook"],              │
-│    "tools": ["Git", "Linux", "Bash", "Docker", "Postman", "Jira/Trello"]       │
-│  }                                                                             │
-│                                                                                │
-│  atomudev@github:~$ cat me.json                                                │
-│                                                                                │
-│  {                                                                             │
-│    "studying": "University Technician in Programming @ UTN",                   │
-│    "learning": ["Cybersecurity"],                                              │
-│    "hobbies": ["Gaming", "Reading"],                                           │
-│    "favorites": {                                                              │
-│      "anime": ["Vinland Saga", "AoT", "Monster", "Mob Psycho 100"],            │
-│      "manga": ["Versus", "OPM", "Vagabond", "Insomniacs After School"],        │
-│      "games": ["Project Zomboid", "Minecraft", "Ultrakill", "Half-Life",       │
-│                "God of War", "Zelda BOTW", "Cuphead", "Stardew Valley"]        │
-│    }                                                                           │
-│  }                                                                             │
-│                                                                                │
-│  atomudev@github:~$ cat contact.txt                                            │
-│                                                                                │
-│  linkedin: in/abel-tomas-romero                                                │
-│  mail:     abeltomasr98@gmail.com                                              │
-│                                                                                │
-│  atomudev@github:~$ _                                                          │
-│                                                                                │
-└────────────────────────────────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│                                                                                                                    │
+│  atomudev@github:~$ whoami                                                                                         │
+│                                                                                                                    │
+│  Abel Tomás Romero                                                                                                 │
+│                                                                                                                    │
+│  atomudev@github:~$ cat bio.txt                                                                                    │
+│                                                                                                                    │
+│  Backend developer from Salta, Argentina, building complete backend systems                                        │
+│  with Java and Spring Boot, and APIs with Python and FastAPI.                                                      │
+│                                                                                                                    │
+│  atomudev@github:~$ cat stack.json                                                                                 │
+│                                                                                                                    │
+│  {                                                                                                                 │
+│    "lang": ["Java", "Python", "TypeScript", "JavaScript", "R"],                                                    │
+│    "backend": ["Spring Boot", "FastAPI", "SQLAlchemy", "Pytest"],                                                  │
+│    "db": ["PostgreSQL", "MySQL", "SQLite", "MongoDB"],                                                             │
+│    "frontend": ["HTML", "CSS", "Vite"],                                                                            │
+│    "data": ["NumPy", "Pandas", "Matplotlib", "Jupyter Notebook"],                                                  │
+│    "tools": ["Git", "Linux", "Bash", "Docker", "Postman", "Jira/Trello"]                                           │
+│  }                                                                                                                 │
+│                                                                                                                    │
+│  atomudev@github:~$ cat me.json                                                                                    │
+│                                                                                                                    │
+│  {                                                                                                                 │
+│    "studying": "University Technician in Programming @ UTN",                                                       │
+│    "learning": ["Cybersecurity"],                                                                                  │
+│    "hobbies": ["Gaming", "Reading"],                                                                               │
+│    "favorites": {                                                                                                  │
+│      "anime": ["Vinland Saga", "AoT", "Monster", "Mob Psycho 100"],                                                │
+│      "manga": ["Versus", "OPM", "Vagabond", "Insomniacs After School"],                                            │
+│      "games": ["Project Zomboid", "Minecraft", "Ultrakill", "Half-Life",                                           │
+│                "God of War", "Zelda BOTW", "Cuphead", "Stardew Valley"]                                            │
+│    }                                                                                                               │
+│  }                                                                                                                 │
+│                                                                                                                    │
+│  atomudev@github:~$ _                                                                                              │
+│                                                                                                                    │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
 ```
